@@ -1,0 +1,6 @@
+{
+  "name": "MixCertificate",
+  "description": "The ultimate bulk certificate generation and verification studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

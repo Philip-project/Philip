@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Times New Roman", Times, Baskerville, Georgia, serif;
+  --font-display: "Times New Roman", Times, Baskerville, Georgia, serif;
+}
+
+.dotted-bg {
+  background-image:
+    radial-gradient(
+      rgba(255,255,255,0.08) 1px,
+      transparent 1px
+    );
+
+  background-size: 30px 30px;
+}
+
